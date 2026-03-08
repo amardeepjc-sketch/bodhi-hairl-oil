@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html>
+<head>
+<title>Bodhi Hair Oil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌿 Bodhi Ayurvedic Hair Oil</h1>
+
+<p class="description">
+Bodhi Hair Oil is a natural Ayurvedic formula made with traditional herbs.
+It helps reduce hair fall, strengthen roots, and improve hair growth.
+Regular use nourishes the scalp and makes hair healthier, thicker, and shinier.
+</p>
+
+<img src="bodh-hair-oil.jpg" class="product">
+
+<h2>Normal Price</h2>
+
+<div class="price">₹400</div>
+
+<a href="upi://pay?pa=chandanshiveamardeep086@okicici&pn=BodhiHairOil&am=400">
+<button class="pay">Pay Now ₹400</button>
+</a>
+
+<br>
+
+<a href="https://wa.me/917506070841?text=I%20want%20to%20buy%20Bodhi%20Hair%20Oil%20for%20400">
+<button class="whatsapp">Order on WhatsApp</button>
+</a>
+
+<hr>
+
+<h2>Instagram Followers Offer 🎉</h2>
+
+<p>Follow @_aayushzz_ on Instagram and unlock special price ₹300</p>
+
+<a href="https://instagram.com/_aayushzz_" target="_blank">
+<button class="follow">Follow on Instagram</button>
+</a>
+
+<br>
+
+<button class="unlock" onclick="unlockPrice()">I Followed – Unlock ₹300 Price</button>
+
+<div id="discount">
+
+<h2>Followers Price</h2>
+
+<div class="price">₹300</div>
+
+<a href="upi://pay?pa=chandanshiveamardeep086@okicici&pn=BodhiHairOil&am=300">
+<button class="pay">Pay Now ₹300</button>
+</a>
+
+<br>
+
+<a href="https://wa.me/917506070841?text=I%20want%20to%20buy%20Bodhi%20Hair%20Oil%20for%20300">
+<button class="whatsapp">Order on WhatsApp</button>
+</a>
+
+</div>
+
+<h2>Customer Reviews ⭐</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+
+<select id="rating">
+<option>⭐</option>
+<option>⭐⭐</option>
+<option>⭐⭐⭐</option>
+<option>⭐⭐⭐⭐</option>
+<option>⭐⭐⭐⭐⭐</option>
+</select>
+
+<br><br>
+
+<textarea id="review" placeholder="Write your review"></textarea>
+
+<br>
+
+<button onclick="addReview()">Submit Review</button>
+
+<div id="reviews"></div>
+
+<script>
+
+function unlockPrice(){
+document.getElementById("discount").style.display="block";
+}
+
+function addReview(){
+
+let name=document.getElementById("name").value;
+let review=document.getElementById("review").value;
+let rating=document.getElementById("rating").value;
+
+let box=document.createElement("div");
+
+box.className="review-box";
+
+box.innerHTML="<h4>"+name+" "+rating+"</h4><p>"+review+"</p>";
+
+document.getElementById("reviews").appendChild(box);
+
+}
+
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
